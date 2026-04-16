@@ -1,0 +1,19 @@
+# Credentials — NEVER commit these
+accounts.json
+credentials.enc
+*.enc
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
